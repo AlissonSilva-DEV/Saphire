@@ -1,0 +1,260 @@
+body{
+    margin: 0px;
+    background-color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+ 
+    margin-left: 0px;
+}
+
+
+
+ul, li{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+.container{
+    margin: 0 auto;
+       max-width: 1200px; 
+       display: flex;
+       justify-content: space-evenly;
+       align-items: center;
+       height: 80px;
+       gap: 70px;
+       flex-wrap: wrap;
+}
+
+.menu{
+    font-size: 20px;
+     display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.menu a{
+    color: #0e333d;
+}
+
+
+
+.main-container{
+    margin: 0 auto;
+    max-width: 1200px;
+    gap: 50px;
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    row-gap: 60px;
+    align-content: center;
+    padding-left: 180px;
+}
+
+.main-container h1{
+    color: #0e333d;
+}
+
+.main-container p{
+    color: black;
+}
+
+.texto{
+align-content: center;
+
+}
+
+.imagem img {
+    width: 420px;
+    height: 450px;
+    border-radius: 35px;
+    padding: 30px;
+}
+
+.botao{
+    width: 120px;
+    height: 35px;
+    background: #0e333d;
+    border-radius: 35px;
+}
+
+.botao a{
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+}
+
+.botaoo{
+width: 400px;
+background: linear-gradient(90deg, white,#6f7e83);
+border-radius: 35px;
+}
+
+.imagem2 img{
+    width: 450px;
+    height: 380px;
+    border-radius: 35px;
+}
+
+.textohh{
+    align-content: center;
+
+}
+
+.textoh{
+    color: #0e333d;
+}
+
+.textoh{
+    height: 70px;
+}
+
+.lerMais {
+     width: 130px;
+    height: 35px;
+    background: #0e333d;
+    border-radius: 35px;
+}
+
+.lerMais a{
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding-top: 8px;
+}
+
+.segundoContainer{
+    margin: 0 auto;
+    max-width: 1200px;
+    padding-top: 80px;
+padding-left: 180px;
+}
+
+.segundoContainer h2{
+color: #0e333d;
+padding-bottom: 15px;
+}
+
+.segundoContainer h2, h3{
+    font-size: 35px;
+}
+
+.segundoContainer h3, p{
+    padding-left: 25px;
+}
+
+.segundoContainer p{
+    color: black;
+}
+
+.imgtextcontainer{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    row-gap: 30px;
+    align-items: center;
+}
+
+.imgtextcontainer img{
+    width: 389px;
+    height: 240px;
+    border-radius: 35px;
+}
+
+.imgtextcontainer h3{
+    color: #0e333d;
+}
+
+.sec{
+    margin: 0px auto;
+    width: 1000px;
+    height: 448px;
+    background: #0e333d;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sec h3, p{
+    color: #fff;
+}
+
+.botaosec {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 222px;
+    height: 60px;
+    background-color: #fff;
+    border-radius: 35px;
+}
+
+.botaosec a{
+    color: black;
+}
+
+
+.section{
+    padding-top: 100px;
+    padding-left: 0px;
+}
+
+.section div{
+border-radius: 50px;
+}
+
+
+.missao{
+    color: black;
+}
+
+footer{
+    background: #0e333d;
+    margin-top: 60px;
+    height: 300px;
+}
+
+.footer{
+    margin: 0 auto;
+    max-width: 1200px;
+        display: flex;
+        justify-content: space-evenly;
+}
+
+.princi2{
+margin-top: 60px;
+}
+
+.footernav-container{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    gap: 60px;  
+    align-items: center;
+    margin-top: 60px;
+}
+
+
+
+.footcoluna{
+    margin: 0px;
+}
+.footcoluna a, li{
+    color: #fff;
+}
+
+
+
+
+.barra{
+    margin-top: 60px;
+    background: #0e333d;
+    display: flex;
+    justify-content: center;
+    align-content: end;
+    border-top: 2px solid #fff ;
+}
